@@ -10,4 +10,4 @@
 ## Как это работает
 Итак нам нужно проверить рабочее ли сейчас время
 
-![](https://github.com/spo0okie/ast-cdr/blob/master/2schedules.png)
+![](https://github.com/spo0okie/ast-cdr/blob/master/2schedules.svg)
